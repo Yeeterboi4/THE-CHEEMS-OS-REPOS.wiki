@@ -1,6 +1,6 @@
-#Booting The Machine
+# Booting The Machine
 
-##Setting Up The Sound System (MSF):
+## Setting Up The Sound System (MSF):
 
 1. Write `MSF BUFFER` in the boot cmd, if you care about MSF closing the windows fast then choose a
 low number like 1 or 2 but if you want it to have less glitches towards checking if the sound is
@@ -26,7 +26,7 @@ to remove these write `MSF CLEANUP` in the boot cmd. If you want it to do this c
 is done then write `MSF ENDADD` then choose CLEANUP, just know that this will make it that playing
 sounds in a row is more difficult.
 
-##In Depth Explanation On How MSF Works:
+## In Depth Explanation On How MSF Works:
 
 The reason why we need delays is because of how it plays sounds, first we copy the WAV file.
 This can take a while because of how these files can range from being 50 KB to 600 KB which
